@@ -4,6 +4,7 @@ A monomial is an expression in algebra that consists of a coefficient(a), in our
 Invalid input example a*x^b. 
 
 Implemented Functions:
+
 • public monom(String S)- This function receives a simple string
 
 • boolean checkBuildString( String s) - Receives a simple string from the above function and creates a new monomial in the shape of ax^b. An array is created by the split function either by “x^” or x. After the array is formed according to the length of the array a monomial is created. We gave each monomial a characteristic “isCreated” when a new valid string is inputed. If an invalid string is inputed, while the Double.parsedouble java functions try to convert the string into a number, it will throw an exception which will be caught using the Try and Catch function and print out “Invalid Monom” to the screen. Return true of false according to the string validation.
@@ -16,7 +17,9 @@ Implemented Functions:
 
 • void String toString()- Returns the existing monomial as a string
 
-• boolean equals(Monom m1)- Tests if this monomial is logically equal to m1 by comparing their coefficient and power, checks if they are equal
+• boolean equals(Object obj)- Only if obj is an instance of polynom_able, tests if this monomial is logically equal to m1 by comparing their coefficient and power, checks if they are equal
+
+• function initfromstring(String s)- receives a String in the form of a monomial, uses monom(String S) to initialize the monomial, returns a function of s value
   
 Polynomial Class
 
@@ -37,7 +40,7 @@ The polynomial class is represented as a Linkedlist of Monoms
 
 • public void multiply(Monom m1)- Multiplies the given polynomial with m1
 
-• public boolean equals(Polynom_able p1)- Tests if the given polynomial is logically equal to p1
+• public boolean equals(Object p1)- Only if p1 is an instance of polynom_able, tests if the given polynomial is logically equal to p1
 
 • public boolean isZero()- Checks if the the given polynomial is zero by checking if the coefficient of each monomial in the linked list is zero
 
@@ -52,6 +55,8 @@ The polynomial class is represented as a Linkedlist of Monoms
 • public Iterator<Monom> iteretor() - Returns an iterator of monoms of the given polynomial
 
 • public String toString()- Returns the existing polynomial as a string
+
+• function initfromstring(String s)- receives a String in the form of a polynomial, uses polynom(String S) to initialize the polynomial, returns a function of s value
 
 Ex1 - ComplexFunction/Functions_GUI 
 
