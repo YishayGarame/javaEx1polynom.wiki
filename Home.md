@@ -142,3 +142,12 @@ contains(Object o)- returns true if and only if ‘funcs’ contains at least on
 >saveToFile(String file)- saves a collection of functions to a given json file
 
 >drawFunctions(width,height,Range rx, Range ry,resolution)- draws all the functions in the collection in a GUI window using the given parameters for the GUI windo and the range & resolution
+
+drawFunctions(String json_file)- draws all the functions in the collection in a GUI window using the given JSON file
+We built the JsonGui class to be able to read from the json_file with the given variables
+        int width;
+	int height;
+	double [] rx;
+	double [] ry;
+	int resolution;	
+The json_file must write the key names as it's written here
