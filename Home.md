@@ -1,5 +1,8 @@
+
+[Monomial](#monomial-class)   [Polinomial](#polynomial-class)
+
 Ex0 - Monomial/Polynomial
-Monomial Class
+# Monomial Class
 A monomial is an expression in algebra that consists of a coefficient(a), in our case, one variable(x) and a non negative integer exponent(b) in the form of ax^b. Ex: 2x^5, -x^3
 Invalid input example a*x^b. 
 Class Variables:(Each Monomial is built from) Coefficient, Power 
@@ -22,7 +25,7 @@ Implemented Functions:
 
 • function initfromstring(String s)- receives a String in the form of a monomial, uses monom(String S) to initialize the monomial, returns a function of s value
   
-Polynomial Class
+# Polynomial Class
 
 A polynomial is an extension of a monomial. It’s an expression consisting of monomials and connecting them through addition and subtraction operations. In the form of a1x^b1+a2x^b2-a3x^b3. Ex: 2x^7+x^3-2x, x^4-5x-6
 The polynomial class is represented as a Linkedlist of Monoms
@@ -59,8 +62,9 @@ The polynomial class is represented as a Linkedlist of Monoms
 
 • function initfromstring(String s)- receives a String in the form of a polynomial, uses polynom(String S) to initialize the polynomial, returns a function of s value
 
-Ex1 - ComplexFunction/Functions_GUI 
+# Ex1  - ComplexFunction/Functions_GUI
 
+# ComplexFunction
 Extension of the Monomial and Polynomial classes
 
 Complex Function Class
@@ -84,70 +88,70 @@ ComplexFunction- A Construction function (we have four different ones) that init
 Operation value, while checking its validity,  by finding the first open parenthesis. Then with recursion, finds the inner most function of Func1 and Func2 and initializes the algebraic expression as a Polynomial object. 
 double f(double x)- Given an x value, computes the f(x) value of each function and returns the computed operation between the left and right side.
 
->function copy()- creates a deep copy of the given Complex Function
+* >function copy()- creates a deep copy of the given Complex Function
 
->plus(function f1)- initializes Operation ‘Plus’ between f1 and the given Complex Function
+* >plus(function f1)- initializes Operation ‘Plus’ between f1 and the given Complex Function
 
->mul(function f1)- initializes Operation ‘Times’ between f1 and the given Complex Function
+* >mul(function f1)- initializes Operation ‘Times’ between f1 and the given Complex Function
 
->div(function f1)- initializes Operation ‘Divid’ between f1 and the given Complex Function
+* >div(function f1)- initializes Operation ‘Divid’ between f1 and the given Complex Function
 
->max(function f1)- initializes Operation ‘Max’ between f1 and the given Complex Function
+* >max(function f1)- initializes Operation ‘Max’ between f1 and the given Complex Function
 
->min(function f1)-initializes Operation ‘Min’ between f1 and the given Complex Function
+* >min(function f1)-initializes Operation ‘Min’ between f1 and the given Complex Function
 
->comp(function f1)- initializes Operation ‘Comp’ between f1 and the given Complex Function
+* >comp(function f1)- initializes Operation ‘Comp’ between f1 and the given Complex Function
 
->function left(function f1)- returns the given f1 function if applicable, else throws an exception because you can't have an initialize a valid Complex Function without func1.
+* >function left(function f1)- returns the given f1 function if applicable, else throws an exception because you can't have an initialize a valid Complex Function without func1.
 
->function right(function f1)- returns the given f2 function if applicable, else returns null
+* >function right(function f1)- returns the given f2 function if applicable, else returns null
 
->boolean equals(Object obj)- The function uses a for loop, only if the object is an instance of function, using the f(x) function, checks if the given Complex Function and Object have the same result for each x value, while -100<=x<=100. You can't actually check if two Complex Functions are equal to one another because there are an infinite amount of numbers
+* >boolean equals(Object obj)- The function uses a for loop, only if the object is an instance of function, using the f(x) function, checks if the given Complex Function and Object have the same result for each x value, while -100<=x<=100. You can't actually check if two Complex Functions are equal to one another because there are an infinite amount of numbers
 
->String toString()- returns the existing Complex Function as a string
+* >String toString()- returns the existing Complex Function as a string
 
-Functions_GUI class
+# Functions_GUI class
 
 The Functions_GUI class implements the interface functions that represents a collection of functions that we can save from to a file or read from a file and represent them in a graphic window. This class uses StdDraw library that implements all the functions we need to be able to open and draw in the graphic window.                                                                                          We used a LinkedList of type function as a way of linking all our different functions, that we want to add to the graphic window, together.
 
->Functions_GUI()- initializes the LinkList ‘funds’
+* >Functions_GUI()- initializes the LinkList ‘funds’
 
->add(function e)- received a function and adds is to ‘funcs’ , returns true if the LinkedList changed as a result from the call. returns false if function e already existed and does not add it
+* >add(function e)- received a function and adds is to ‘funcs’ , returns true if the LinkedList changed as a result from the call. returns false if function e already existed and does not add it
 
->addAll(Collection<? extends function> c)- Adds all of the elements in the specified collection to ‘funcs’ returns true if this collection changed as a result of the call
+* >addAll(Collection<? extends function> c)- Adds all of the elements in the specified collection to ‘funcs’ returns true if this collection changed as a result of the call
 
->clear()- removes all of the elements from ‘funcs’
-contains(Object o)- returns true if and only if ‘funcs’ contains at least one element e such that Objects.equals(o,e).
+* >clear()- removes all of the elements from ‘funcs’
+* >contains(Object o)- returns true if and only if ‘funcs’ contains at least one element e such that Objects.equals(o,e).
 
->containsAll(Collection<?> c)- returns true if this collection contains all of the elements in the specified collection
+* >containsAll(Collection<?> c)- returns true if this collection contains all of the elements in the specified collection
 
->isEmpty()- returns true if ‘funcs’ contains no elements
+* >isEmpty()- returns true if ‘funcs’ contains no elements
 
->iterator()- returns an iterator over the elements in ‘funds’
+* >iterator()- returns an iterator over the elements in ‘funds’
 
->remove(Object o)- removes a single instance of the specified element from ‘funcs’, if it is present 
+* >remove(Object o)- removes a single instance of the specified element from ‘funcs’, if it is present 
 
->removeAll(Collection<?> c)- removes all of ‘funcs’ elements that are also contained in the specified collection
+* >removeAll(Collection<?> c)- removes all of ‘funcs’ elements that are also contained in the specified collection
 
->retainAll(Collection<?> c)- retains only the elements in ‘funcs’ that are contained in the specified collection
+* >retainAll(Collection<?> c)- retains only the elements in ‘funcs’ that are contained in the specified collection
 
->size()- Returns the number of elements in this collection
+* >size()- Returns the number of elements in this collection
 
->toArray()- returns an array containing all of the elements in ‘funcs’
+* >toArray()- returns an array containing all of the elements in ‘funcs’
 
->toArray(T[] a)- adds all elements of ‘funcs’ into an array of type and returns the array
+* >toArray(T[] a)- adds all elements of ‘funcs’ into an array of type and returns the array
 
->initFromFile(String file)- initializes a new collection of functions from a given son file
+* >initFromFile(String file)- initializes a new collection of functions from a given son file
 
->saveToFile(String file)- saves a collection of functions to a given json file
+* >saveToFile(String file)- saves a collection of functions to a given json file
 
->drawFunctions(width,height,Range rx, Range ry,resolution)- draws all the functions in the collection in a GUI window using the given parameters for the GUI windo and the range & resolution
+* >drawFunctions(width,height,Range rx, Range ry,resolution)- draws all the functions in the collection in a GUI window using the given parameters for the GUI windo and the range & resolution
 
-drawFunctions(String json_file)- draws all the functions in the collection in a GUI window using the given JSON file
-We built the JsonGui class to be able to read from the json_file with the given variables
+* >drawFunctions(String json_file)- draws all the functions in the collection in a GUI window using the given JSON file
+* We built the JsonGui class to be able to read from the json_file with the given variables
         int width;
-	int height;
-	double [] rx;
-	double [] ry;
-	int resolution;	
-The json_file must write the key names as it's written here
+ 	int height;
+ 	double [] rx;
+ 	double [] ry;
+ 	int resolution;	
+* The json_file must write the key names as it's written here
