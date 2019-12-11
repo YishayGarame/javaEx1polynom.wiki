@@ -2,6 +2,7 @@ Ex0 - Monomial/Polynomial
 Monomial Class
 A monomial is an expression in algebra that consists of a coefficient(a), in our case, one variable(x) and a non negative integer exponent(b) in the form of ax^b. Ex: 2x^5, -x^3
 Invalid input example a*x^b. 
+Class Variables:(Each Monomial is built from) Coefficient, Power 
 
 Implemented Functions:
 
