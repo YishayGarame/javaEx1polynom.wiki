@@ -1,7 +1,6 @@
 
-[Monomial](#monomial-class)   [Polinomial](#polynomial-class)
+[Monomial](#monomial-class)   [Polinomial](#polynomial-class)   [ComplexFunction](#ComplexFunction-class)  [Functions_GUI](#Functions_GUI-class)
 
-Ex0 - Monomial/Polynomial
 # Monomial Class
 A monomial is an expression in algebra that consists of a coefficient(a), in our case, one variable(x) and a non negative integer exponent(b) in the form of ax^b. Ex: 2x^5, -x^3
 Invalid input example a*x^b. 
@@ -62,7 +61,6 @@ The polynomial class is represented as a Linkedlist of Monoms
 
 • function initfromstring(String s)- receives a String in the form of a polynomial, uses polynom(String S) to initialize the polynomial, returns a function of s value
 
-# Ex1  - ComplexFunction/Functions_GUI
 
 # ComplexFunction
 Extension of the Monomial and Polynomial classes
