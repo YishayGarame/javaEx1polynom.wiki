@@ -62,7 +62,7 @@ The polynomial class is represented as a Linkedlist of Monoms
 • function initfromstring(String s)- receives a String in the form of a polynomial, uses polynom(String S) to initialize the polynomial, returns a function of s value
 
 
-# ComplexFunction
+# ComplexFunction Class
 Extension of the Monomial and Polynomial classes
 
 Complex Function Class
