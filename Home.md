@@ -1,5 +1,5 @@
 
-[Monomial](#monomial-class)   [Polinomial](#polynomial-class)   [ComplexFunction](#ComplexFunction-class)  [Functions_GUI](#Functions_GUI-class)
+[Monomial](#monomial-class)   [Polynomial](#polynomial-class)   [ComplexFunction](#complexFunction-class)  [Functions_GUI](#functions_GUI-class)
 
 # Monomial Class
 A monomial is an expression in algebra that consists of a coefficient(a), in our case, one variable(x) and a non negative integer exponent(b) in the form of ax^b. Ex: 2x^5, -x^3
